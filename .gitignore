@@ -33,6 +33,12 @@ yarn-error.*
 # local env files
 .env*.local
 
+# Firebase credentials
+firebase.js
+
+# Claude Code workspace
+.claude/
+
 # typescript
 *.tsbuildinfo
 
