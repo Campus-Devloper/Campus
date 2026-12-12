@@ -33,6 +33,7 @@ export default function News() {
       const url = `https://newsdata.io/api/1/latest?apikey=${API_KEY}&category=${kategori}&language=da`;
       const res  = await fetch(url);
       const data = await res.json();
+      console.log(JSON.stringify(data, null, 2))
       if (data.status === 'success') {
         setArtikler(data.results ?? []);
       } else {
