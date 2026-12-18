@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "Campus-temp",
-    "slug": "Campus-temp",
+    "name": "Campus",
+    "slug": "Campus",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
